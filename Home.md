@@ -11,7 +11,7 @@ The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Repl
 
 `$ make telosb install,<mote unique id number>`
 
-For micaZ, the mote doesn't appear using the motelist command. Use a teloB mote to confirm the USB port id and follow the installation method:
+For micaZ, the mote doesn't appear using the motelist command. Use a telosB mote and motelist to confirm the USB port id and follow the installation method:
 
 `$ make micaz`
 
