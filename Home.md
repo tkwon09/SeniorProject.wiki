@@ -82,4 +82,12 @@ This is a sample flow graph using the IEEE802.15.4 O-QPSK transceiver blocks. Si
 
 #### usrp-rx
 
-This is the receiving flow graph we 
+This is the receiving flow graph we intended to use. It did not work during our tests.
+
+#### usrp-tx
+
+This is the transmitting flow graph we intended to use. We were able to produce a signal at the correct AM frequency.
+
+#### filetransfer-simulation
+
+This is a test flow graph to append file data with TinyOS header information, modulate the packet, and transmit at the correct AM frequency. It makes use of our custom block tos_add_header_dec.
