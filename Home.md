@@ -18,6 +18,8 @@ Note: this method takes several hours but is the most reliable.
 #### IEEE802.15.4 O-QPSK transceiver
 To install the GNU Radio blocks, follow the instructions at: https://github.com/bastibl/gr-ieee802-15-4
 
+## Project Components
+
 #### USRPTest
 
 The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Replace the COMPONENT variable to install one or the other. Open a terminal and navigate to the USRPTest folder. Then, follow the usual installation method:
