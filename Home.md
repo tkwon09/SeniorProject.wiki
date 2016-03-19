@@ -9,4 +9,5 @@ Our project used the squeeze source:
 The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Replace the COMPONENT variable to install one or the other. Then, follow the usual installation method:
 
 `$ make telosb`
+
 `$ make telosb install,<mote unique id>`
