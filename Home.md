@@ -18,3 +18,5 @@ For micaZ, the mote doesn't appear using the motelist command. Use a telosB mote
 `$ make micaz`
 
 `$ make micaz install mib520,<USB port id>`
+
+A more comprehensive guide can be found here: http://tinyos.stanford.edu/tinyos-wiki/index.php/Getting_Started_with_TinyOS
