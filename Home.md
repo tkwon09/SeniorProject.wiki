@@ -5,7 +5,9 @@ Ensure that TinyOS is installed as specified at http://tinyos.stanford.edu/tinyo
 
 `    deb http://tinyprod.net/repos/debian squeeze main`
 
-The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Replace the COMPONENT variable to install one or the other. Then, follow the usual installation method:
+It is important that the TinyOS environment is set up correctly before attempting to make TinyOS programs. The tos-check-env command is essential for troubleshooting.
+
+The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Replace the COMPONENT variable to install one or the other. Open a terminal and navigate to the USRPTest folder. Then, follow the usual installation method:
 
 `$ make telosb`
 
