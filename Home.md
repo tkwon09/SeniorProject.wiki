@@ -22,7 +22,7 @@ To install the GNU Radio blocks, follow the instructions at: https://github.com/
 
 #### USRPTest
 
-The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Replace the COMPONENT variable to install one or the other. Open a terminal and navigate to the USRPTest folder. Then, follow the usual installation method:
+The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Redefine the COMPONENT variable to install one or the other. Open a terminal and navigate to the USRPTest folder. Then, follow the usual installation method:
 
 `$ make telosb`
 
