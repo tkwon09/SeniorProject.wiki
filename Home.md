@@ -1,11 +1,24 @@
 # Senior Project 2016
-#### USRPTest
+
+## Prerequisites
+
+#### TinyOS
 
 Ensure that TinyOS is installed as specified at http://tinyos.stanford.edu/tinyos-wiki/index.php/Automatic_installation. For the toolchain in step one, we used the squeeze repository NOT wheezy.
 
 `    deb http://tinyprod.net/repos/debian squeeze main`
 
 It is important that the TinyOS environment is set up correctly before attempting to make TinyOS programs. The tos-check-env command is essential for troubleshooting.
+
+#### GNU Radio
+To install GNU Radio, use the build-gnuradio script found at: https://gnuradio.org/redmine/projects/gnuradio/wiki/InstallingGRFromSource
+
+Note: this method takes several hours but is the most reliable.
+
+#### IEEE802.15.4 O-QPSK transceiver
+To install the GNU Radio blocks, follow the instructions at: https://github.com/bastibl/gr-ieee802-15-4
+
+#### USRPTest
 
 The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Replace the COMPONENT variable to install one or the other. Open a terminal and navigate to the USRPTest folder. Then, follow the usual installation method:
 
@@ -45,5 +58,26 @@ To install the gr-seniorproj module, open a terminal in the build folder and run
 
 `$ sudo make install`
 
-
 `$ sudo ldconfig`
+
+This should make the block available in GNU Radio Companion. tos_add_header_dec takes a vector of bytes and outputs bytes for further processing. tos_add_header_dec requires several arguments:
+
+Destination Address: Active Message destination. Use 0xFFFF to broadcast to all.
+
+Source Address: Mote ID of the transmitter. Use 0x0001 by default.
+
+Message Length: Length of the payload in bytes.
+
+Group ID: Network information we do not make use of. Use 0x0022 by default.
+
+AM Handler Type: Radio information we do not modify. Use 0x001A by default.
+
+filetranfer-simulation is a flow graph using this block.
+
+#### usrp-mote
+
+This is a sample flow graph using the IEEE802.15.4 O-QPSK transceiver blocks. Simply double-click the .grc file to open in GNU Radio Companion.
+
+#### usrp-rx
+
+This is the receiving flow graph we 
