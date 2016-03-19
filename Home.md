@@ -1,5 +1,5 @@
 # Senior Project 2016
-## USRPTest
+#### USRPTest
 
 Ensure that TinyOS is installed as specified at http://tinyos.stanford.edu/tinyos-wiki/index.php/Automatic_installation. For the toolchain in step one, we used the squeeze repository NOT wheezy.
 
