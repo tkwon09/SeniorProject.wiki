@@ -10,4 +10,4 @@ The folder contains both USRPReceiveAppC and USRPTransmitAppC applications. Repl
 
 `$ make telosb`
 
-`$ make telosb install,<mote unique id>`
+`$ make telosb install,<mote unique id number>`
